@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "starter": {
+      "command": "mcp-server-starter"
+    }
+  }
+}
